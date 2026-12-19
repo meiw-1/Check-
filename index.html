@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bluepine Web Studio - Fast, simple websites for small businesses</title>
+  <meta name="description" content="Bluepine Web Studio designs and builds fast, simple websites for small businesses. See our work, our process, and get a free quote.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f766e'/%3E%3Cpath d='M32 12 18 44h28z' fill='%23fff'/%3E%3C/svg%3E">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bluepine Web Studio - Fast, simple websites for small businesses">
+  <meta property="og:description" content="We design and build fast, simple websites for small businesses. Get a free quote.">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Bluepine Web Studio",
+    "description": "Web design and development for small businesses.",
+    "serviceType": "Web design"
+  }
+  </script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <a class="logo" href="#">Bluepine</a>
+    <nav aria-label="Main">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#process">Process</a>
+      <a href="#faq">FAQ</a>
+      <a href="#contact">Contact</a>
+      <button id="theme-toggle" type="button" aria-label="Switch between light and dark mode">Dark mode</button>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1 id="greeting">Websites that load fast and look like your business.</h1>
+      <p>Bluepine builds clean, mobile-friendly websites for small businesses. No bloat, no monthly fees for hosting tricks, just a site that works.</p>
+      <a class="button" href="#contact">Get a free quote</a>
+    </section>
+
+    <section id="services">
+      <h2>What we do</h2>
+      <div class="grid">
+        <article>
+          <h3>Business websites</h3>
+          <p>A clear homepage, your services, and a way for customers to reach you.</p>
+        </article>
+        <article>
+          <h3>Landing pages</h3>
+          <p>One focused page for a launch, an offer, or an event.</p>
+        </article>
+        <article>
+          <h3>Redesigns</h3>
+          <p>We take a slow or outdated site and make it fast and modern.</p>
+        </article>
+        <article>
+          <h3>Search setup</h3>
+          <p>Titles, descriptions, and structure so Google can understand your site.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="work">
+      <h2>Recent work</h2>
+      <div class="grid">
+        <article>
+          <h3>Harbor Bakery</h3>
+          <p>Menu, hours, and online ordering link. Loads in under a second.</p>
+        </article>
+        <article>
+          <h3>Kestrel Physio</h3>
+          <p>Booking page and service pages for a local clinic.</p>
+        </article>
+        <article>
+          <h3>Mason &amp; Co. Builders</h3>
+          <p>Project gallery and quote request form.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="process">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><strong>Chat.</strong> You tell us about your business and what the site needs to do.</li>
+        <li><strong>Design.</strong> We send a first version within a week.</li>
+        <li><strong>Revise.</strong> You request changes until you are happy.</li>
+        <li><strong>Launch.</strong> We put it online and connect your domain.</li>
+      </ol>
+    </section>
+
+    <section id="faq">
+      <h2>Questions</h2>
+      <details>
+        <summary>How long does a website take?</summary>
+        <p>Most sites are ready in two to three weeks, depending on how quickly we get your text and photos.</p>
+      </details>
+      <details>
+        <summary>Do I need to buy hosting?</summary>
+        <p>No. We use free, fast hosting, so you only pay for your domain name, usually about $10 to $15 a year.</p>
+      </details>
+      <details>
+        <summary>Will people find my site on Google?</summary>
+        <p>We set up the basics Google looks for. Ranking takes time and depends on competition in your area.</p>
+      </details>
+      <details>
+        <summary>Can I update it myself later?</summary>
+        <p>Yes. We can show you how to change text and photos, or we can do updates for you.</p>
+      </details>
+    </section>
+
+    <section id="contact">
+      <h2>Get a free quote</h2>
+      <p>Tell us a little about your project. We reply within two working days.</p>
+
+      <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contact-form">
+        <input type="hidden" name="form-name" value="contact">
+        <p class="hidden"><label>Leave this empty: <input name="bot-field"></label></p>
+
+        <label for="name">Your name</label>
+        <input id="name" name="name" type="text" required autocomplete="name">
+
+        <label for="email">Your email</label>
+        <input id="email" name="email" type="email" required autocomplete="email">
+
+        <label for="message">About your project</label>
+        <textarea id="message" name="message" rows="5" required></textarea>
+
+        <button class="button" type="submit">Send message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Bluepine Web Studio</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
